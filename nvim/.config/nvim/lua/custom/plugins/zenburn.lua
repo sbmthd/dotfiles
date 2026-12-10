@@ -1,7 +1,5 @@
 return {
     "phha/zenburn.nvim",
-    priority = 1000,
-    config = function()
-        require("zenburn").setup()
-    end,
+    -- setup() applies the colors immediately, which would paint over rex-theme at startup
+    lazy = true,
 }
